@@ -1,0 +1,9 @@
+ @import 'tailwindcss';
+
+:root {
+   --light-blue: hsl(223, 64%, 98%);
+   --dark-blue: hsl(220, 13%, 13%);
+   --grayish-blue: hsl(219, 14%, 63%);
+   --light-grayish-blue: hsl(220, 14%, 96%);
+   --orange: hsl(26, 100%, 55%);
+}
